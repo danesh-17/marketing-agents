@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Marketing Agents">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2b26"/><stop offset="1" stop-color="#2f6f5e"/></linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect x="70" y="70" width="34" height="34" rx="9" fill="#e0a458"/>
+  <text x="120" y="98" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Marketing Agents</text>
+  <text x="70" y="156" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#d8e4de">Product photos and facts in. Reviewed posts, listings, emails and ads out.</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1b1408">
+    <rect x="70" y="194" width="170" height="38" rx="19" fill="#e0a458"/><text x="155" y="219" text-anchor="middle">Social + graphics</text>
+    <rect x="254" y="194" width="130" height="38" rx="19" fill="#e0a458"/><text x="319" y="219" text-anchor="middle">SEO copy</text>
+    <rect x="398" y="194" width="150" height="38" rx="19" fill="#e0a458"/><text x="473" y="219" text-anchor="middle">Email flows</text>
+    <rect x="562" y="194" width="160" height="38" rx="19" fill="#e0a458"/><text x="642" y="219" text-anchor="middle">Google + Meta</text>
+  </g>
+  <circle cx="1060" cy="140" r="86" fill="#e0a458" opacity="0.18"/>
+  <circle cx="1060" cy="140" r="52" fill="#e0a458" opacity="0.35"/>
+  <circle cx="1060" cy="140" r="22" fill="#e0a458"/>
+</svg>

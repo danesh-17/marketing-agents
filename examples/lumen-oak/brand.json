@@ -1,0 +1,13 @@
+{
+  "company_name": "Lumen & Oak",
+  "tagline": "Slow evenings, well lit.",
+  "voice": "Warm, calm and unhurried. Short sentences. Sensory but never flowery. No hype, no exclamation marks.",
+  "audience": "Adults 25-45 who like a tidy, cozy home and give thoughtful gifts.",
+  "colors": {"primary": "#2B3A33", "secondary": "#F3ECE0", "accent": "#E0A458", "text": "#FFFFFF"},
+  "banned_words": ["cheap", "bargain", "revolutionary"],
+  "brand_hashtags": ["LumenAndOak"],
+  "website": "https://example.com/lumen-and-oak",
+  "postal_address": "123 Example Street, Sampletown, ST 00000",
+  "required_disclaimer": "Never leave a burning candle unattended.",
+  "language": "en"
+}

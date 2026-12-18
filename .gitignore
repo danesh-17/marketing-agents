@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+
+# Secrets and client data: never commit these
+.env
+data/
+*.sqlite
+*.db
+workspaces/
+
+# Frontend tooling (the built app in src/market_agents/static/app IS committed so Python-only installs work)
+web/node_modules/

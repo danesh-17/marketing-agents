@@ -1,0 +1,17 @@
+{
+  "product_id": "cedar-amber-candle",
+  "name": "Cedar & Amber Soy Candle",
+  "category": "Home fragrance",
+  "description": "A hand-poured soy wax candle in a reusable amber glass jar. Notes of cedarwood, amber and a little vanilla. Cotton wick.",
+  "features": [
+    "Hand-poured soy wax",
+    "Cotton wick",
+    "Reusable amber glass jar with a wooden lid",
+    "Notes of cedarwood, amber and vanilla",
+    "Approximately 45 hours of burn time"
+  ],
+  "price": "$28",
+  "url": "https://example.com/lumen-and-oak/cedar-amber",
+  "approved_claims": ["Approximately 45 hours of burn time", "Hand-poured soy wax"],
+  "notes": "Sample product for a fictional company. Not a real brand."
+}
